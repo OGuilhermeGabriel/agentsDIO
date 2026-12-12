@@ -1,0 +1,18 @@
+# Dataset (>100 MB - lido via URL no notebook)
+creditcard.csv
+*.csv
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Arquivos temporários e SO
+.DS_Store
+Thumbs.db
